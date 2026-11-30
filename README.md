@@ -1,6 +1,6 @@
 # Triagem de Tickets com Orquestração Multiagente
 
-PoC do **Tema 4: Orquestração de Agentes, Sistemas Multiagentes e Automação Inteligente** (AV3, Machine Learning).
+PoC de **Orquestração de Agentes, Sistemas Multiagentes e Automação Inteligente**.
 
 ## Objetivo
 
