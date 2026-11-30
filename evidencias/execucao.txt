@@ -1,0 +1,9 @@
+[OK] T001 -> respondido       (7 passos)
+[OK] T002 -> respondido       (7 passos)
+[OK] T003 -> respondido       (7 passos)
+[OK] T004 -> respondido       (8 passos)
+[OK] T005 -> respondido       (7 passos)
+[OK] T006 -> escalado_humano  (5 passos)
+[OK] T007 -> escalado_humano  (2 passos)
+
+motor=local | 7/7 casos conforme o esperado | /home/claude/triagem-tickets/evidencias/resultados.json

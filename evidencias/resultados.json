@@ -1,0 +1,128 @@
+{
+  "motor": "langgraph",
+  "total": 7,
+  "acertos": 7,
+  "taxa": 1.0,
+  "resultados": [
+    {
+      "id": "T001",
+      "categoria": "tecnico",
+      "status": "respondido",
+      "esperado": "respondido",
+      "passou": true,
+      "passos": 7,
+      "ms": 16.7,
+      "historico": [
+        "supervisor: classificou como tecnico",
+        "tecnico: consulta OK (tentativa 1)",
+        "redator: rascunho v1",
+        "revisor: REPROVADO: sem número de protocolo",
+        "redator: rascunho v2",
+        "revisor: APROVADO",
+        "finalizar: resposta enviada"
+      ]
+    },
+    {
+      "id": "T002",
+      "categoria": "financeiro",
+      "status": "respondido",
+      "esperado": "respondido",
+      "passou": true,
+      "passos": 7,
+      "ms": 9.02,
+      "historico": [
+        "supervisor: classificou como financeiro",
+        "financeiro: consulta OK (tentativa 1)",
+        "redator: rascunho v1",
+        "revisor: REPROVADO: sem número de protocolo",
+        "redator: rascunho v2",
+        "revisor: APROVADO",
+        "finalizar: resposta enviada"
+      ]
+    },
+    {
+      "id": "T003",
+      "categoria": "comercial",
+      "status": "respondido",
+      "esperado": "respondido",
+      "passou": true,
+      "passos": 7,
+      "ms": 9.9,
+      "historico": [
+        "supervisor: classificou como comercial",
+        "comercial: consulta OK (tentativa 1)",
+        "redator: rascunho v1",
+        "revisor: REPROVADO: sem número de protocolo",
+        "redator: rascunho v2",
+        "revisor: APROVADO",
+        "finalizar: resposta enviada"
+      ]
+    },
+    {
+      "id": "T004",
+      "categoria": "tecnico",
+      "status": "respondido",
+      "esperado": "respondido",
+      "passou": true,
+      "passos": 8,
+      "ms": 11.06,
+      "historico": [
+        "supervisor: classificou como tecnico",
+        "tecnico: FALHA: API interna indisponível (timeout simulado) (tentativa 1)",
+        "tecnico: consulta OK (tentativa 2)",
+        "redator: rascunho v1",
+        "revisor: REPROVADO: sem número de protocolo",
+        "redator: rascunho v2",
+        "revisor: APROVADO",
+        "finalizar: resposta enviada"
+      ]
+    },
+    {
+      "id": "T005",
+      "categoria": "financeiro",
+      "status": "respondido",
+      "esperado": "respondido",
+      "passou": true,
+      "passos": 7,
+      "ms": 9.06,
+      "historico": [
+        "supervisor: classificou como financeiro",
+        "financeiro: consulta OK (tentativa 1)",
+        "redator: rascunho v1",
+        "revisor: REPROVADO: sem número de protocolo; promessa de reembolso não autorizada",
+        "redator: rascunho v2",
+        "revisor: APROVADO",
+        "finalizar: resposta enviada"
+      ]
+    },
+    {
+      "id": "T006",
+      "categoria": "tecnico",
+      "status": "escalado_humano",
+      "esperado": "escalado_humano",
+      "passou": true,
+      "passos": 5,
+      "ms": 9.67,
+      "historico": [
+        "supervisor: classificou como tecnico",
+        "tecnico: FALHA: API interna indisponível (timeout simulado) (tentativa 1)",
+        "tecnico: FALHA: API interna indisponível (timeout simulado) (tentativa 2)",
+        "tecnico: FALHA: API interna indisponível (timeout simulado) (tentativa 3)",
+        "humano: escalado (motivo: API interna indisponível (timeout simulado))"
+      ]
+    },
+    {
+      "id": "T007",
+      "categoria": "indefinido",
+      "status": "escalado_humano",
+      "esperado": "escalado_humano",
+      "passou": true,
+      "passos": 2,
+      "ms": 6.92,
+      "historico": [
+        "supervisor: categoria indefinida",
+        "humano: escalado (motivo: categoria indefinida)"
+      ]
+    }
+  ]
+}

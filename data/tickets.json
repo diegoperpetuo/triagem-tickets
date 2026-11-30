@@ -1,0 +1,9 @@
+[
+  {"id": "T001", "texto": "Meu login não funciona desde ontem", "valor": 0, "simular_falhas": 0, "esperado": "respondido"},
+  {"id": "T002", "texto": "Fui cobrado duas vezes na fatura, quero reembolso", "valor": 120, "simular_falhas": 0, "esperado": "respondido"},
+  {"id": "T003", "texto": "Quero fazer upgrade do meu plano", "valor": 0, "simular_falhas": 0, "esperado": "respondido"},
+  {"id": "T004", "texto": "Erro ao abrir o sistema, travou", "valor": 0, "simular_falhas": 1, "esperado": "respondido"},
+  {"id": "T005", "texto": "Cobrança indevida no boleto, exijo reembolso", "valor": 900, "simular_falhas": 0, "esperado": "respondido"},
+  {"id": "T006", "texto": "Bug no app, não funciona o pagamento", "valor": 0, "simular_falhas": 5, "esperado": "escalado_humano"},
+  {"id": "T007", "texto": "Qual a previsão do tempo amanhã?", "valor": 0, "simular_falhas": 0, "esperado": "escalado_humano"}
+]
