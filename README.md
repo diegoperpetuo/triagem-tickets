@@ -88,4 +88,4 @@ As evidências registradas foram geradas com o executor local (campo `motor` em 
 
 ## Autoria e fontes
 
-Estrutura de código gerada com apoio de IA generativa (Claude) e adaptada/validada pela equipe. Tecnologias: Python, LangGraph, pytest. Preencha aqui a divisão de contribuições por integrante.
+Estrutura de código gerada com apoio de IA generativa (Claude) e adaptada/validada pela equipe. Tecnologias: Python, LangGraph, pytest.
